@@ -14,7 +14,12 @@ def _cors_origins() -> list[str]:
     return origins or ["http://localhost:5173"]
 
 
-app = FastAPI(title="Wind Forecast Monitor")
+app = FastAPI(
+    title="Wind Forecast Monitor",
+    docs_url="/api/docs",
+    redoc_url=None,
+    openapi_url="/api/openapi.json",
+)
 
 app.add_middleware(
     CORSMiddleware,
