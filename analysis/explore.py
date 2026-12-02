@@ -1,6 +1,6 @@
 """Summarise downloaded wind actuals and forecasts.
 
-Reads data/actuals.csv and data/forecasts.csv and writes
+Reads backend/data/actuals.csv and backend/data/forecasts.csv and writes
 analysis/exploration_report.md. This is exploratory only and is not used by
 the application.
 """
@@ -12,8 +12,8 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-ACTUALS_PATH = ROOT / "data" / "actuals.csv"
-FORECASTS_PATH = ROOT / "data" / "forecasts.csv"
+ACTUALS_PATH = ROOT / "backend" / "data" / "actuals.csv"
+FORECASTS_PATH = ROOT / "backend" / "data" / "forecasts.csv"
 REPORT_PATH = ROOT / "analysis" / "exploration_report.md"
 
 HORIZON_BINS = [0, 6, 12, 24, 36, 48, float("inf")]

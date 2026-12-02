@@ -18,12 +18,12 @@ FORECAST_COLUMNS = ("publish_time", "start_time", "generation_mw")
 def data_dir() -> Path:
     """Directory holding actuals.csv and forecasts.csv.
 
-    Uses DATA_DIR when set, otherwise the repository data directory.
+    Uses DATA_DIR when set, otherwise backend/data next to the app package.
     """
     override = os.environ.get("DATA_DIR")
     if override:
         return Path(override)
-    return Path(__file__).resolve().parents[3] / "data"
+    return Path(__file__).resolve().parents[2] / "data"
 
 
 def load_actuals() -> pd.DataFrame:

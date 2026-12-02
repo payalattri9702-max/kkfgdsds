@@ -308,7 +308,7 @@ def download(
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out-dir", type=Path, default=Path("data"))
+    parser.add_argument("--out-dir", type=Path, default=Path("backend/data"))
     parser.add_argument("--actuals-from", type=date.fromisoformat, default=DEFAULT_ACTUALS_FROM)
     parser.add_argument("--actuals-to", type=date.fromisoformat, default=DEFAULT_ACTUALS_TO)
     parser.add_argument("--publish-from", type=parse_utc, default=DEFAULT_PUBLISH_FROM)

@@ -172,8 +172,8 @@ def test_invalid_query_is_422(client: TestClient, params: dict, message: str | N
 
 
 def test_real_january_15_gates(monkeypatch: pytest.MonkeyPatch) -> None:
-    actuals = ROOT / "data" / "actuals.csv"
-    forecasts = ROOT / "data" / "forecasts.csv"
+    actuals = ROOT / "backend" / "data" / "actuals.csv"
+    forecasts = ROOT / "backend" / "data" / "forecasts.csv"
     if not actuals.is_file() or not forecasts.is_file():
         pytest.skip("real data files are missing")
     monkeypatch.delenv("DATA_DIR", raising=False)

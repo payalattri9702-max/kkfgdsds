@@ -10,7 +10,7 @@ COPY backend/requirements.txt /app/requirements.txt
 RUN pip install --no-cache-dir -r /app/requirements.txt
 
 COPY backend/app /app/app
-COPY data /app/data
+COPY backend/data /app/data
 
 RUN useradd --create-home --uid 10001 appuser \
     && chown -R appuser:appuser /app
