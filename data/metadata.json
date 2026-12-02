@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-02T19:45:18Z",
+  "sources": {
+    "actuals": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELHH/stream",
+    "forecasts": "https://data.elexon.co.uk/bmrs/api/v1/datasets/WINDFOR/stream"
+  },
+  "target_window": {
+    "start": "2026-01-02T00:00:00Z",
+    "end": "2026-02-01T23:30:00Z"
+  },
+  "actuals": {
+    "row_count": 1488,
+    "min_start_time": "2026-01-02T00:00:00Z",
+    "max_start_time": "2026-02-01T23:30:00Z"
+  },
+  "forecasts": {
+    "row_count": 14383,
+    "min_publish_time": "2025-12-31T02:30:00Z",
+    "max_publish_time": "2026-02-01T22:30:00Z",
+    "min_start_time": "2026-01-02T00:00:00Z",
+    "max_start_time": "2026-02-01T23:00:00Z"
+  }
+}
