@@ -2,29 +2,17 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 from datetime import date
-from typing import Literal
 
 from fastapi import HTTPException, Query
 
 from app.core.selection import parse_gate_time
 from app.data.loader import load_actuals
+from app.models import Mode, ResolvedQuery
+from app.services.analysis import available_delivery_days
 
-Mode = Literal["gate", "horizon"]
 HORIZON_MIN = 0.0
 HORIZON_MAX = 72.0
-
-
-@dataclass(frozen=True)
-class ResolvedQuery:
-    """Selection parameters after defaults are filled from the dataset."""
-
-    start: date
-    end: date
-    mode: Mode
-    gate: str
-    horizon_h: float
 
 
 def selection_params(
@@ -68,8 +56,6 @@ def _resolve_dates(
 ) -> ResolvedQuery:
     if load_actuals().empty:
         raise HTTPException(status_code=422, detail="No actuals are available")
-    from app.services.analysis import available_delivery_days
-
     first, last = available_delivery_days()
     resolved_start = first if start is None else start
     resolved_end = last if end is None else end

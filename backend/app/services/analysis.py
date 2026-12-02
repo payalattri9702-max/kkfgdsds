@@ -6,7 +6,6 @@ from datetime import date
 
 import pandas as pd
 
-from app.api.deps import ResolvedQuery
 from app.core.metrics import (
     cover_recommendation,
     daily_error,
@@ -41,6 +40,7 @@ from app.models import (
     PublishUse,
     QueryDefaults,
     ResolvedParams,
+    ResolvedQuery,
     SeriesResponse,
     SummaryMetrics,
 )

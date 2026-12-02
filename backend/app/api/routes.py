@@ -2,8 +2,15 @@
 
 from fastapi import APIRouter, Depends
 
-from app.api.deps import ResolvedQuery, date_params, selection_params
-from app.models import HealthResponse, HorizonBucket, MetaResponse, MetricsResponse, SeriesResponse
+from app.api.deps import date_params, selection_params
+from app.models import (
+    HealthResponse,
+    HorizonBucket,
+    MetaResponse,
+    MetricsResponse,
+    ResolvedQuery,
+    SeriesResponse,
+)
 from app.services.analysis import build_error_by_horizon, build_meta, build_metrics, build_series
 
 router = APIRouter(prefix="/api")

@@ -2,12 +2,24 @@
 
 from __future__ import annotations
 
+from dataclasses import dataclass
 from datetime import date
 from typing import Literal
 
 from pydantic import BaseModel, Field
 
 Mode = Literal["gate", "horizon"]
+
+
+@dataclass(frozen=True)
+class ResolvedQuery:
+    """Selection parameters after defaults are filled from the dataset."""
+
+    start: date
+    end: date
+    mode: Mode
+    gate: str
+    horizon_h: float
 
 
 class HealthResponse(BaseModel):
