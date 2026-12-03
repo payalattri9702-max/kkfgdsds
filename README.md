@@ -9,7 +9,7 @@ This app shows a UK day-ahead power buyer what national wind generation the mark
 - Dashboard: https://kkfgdsds-hazel.vercel.app
 - API docs: https://kkfgdsds-hazel.vercel.app/api/docs
 - Health: https://kkfgdsds-hazel.vercel.app/api/health
-- Video walkthrough: `<placeholder>`
+- Video walkthrough: https://youtu.be/7XFXJWRSxZI
 
 ## Key findings for January 2026 (09:20 gate)
 
